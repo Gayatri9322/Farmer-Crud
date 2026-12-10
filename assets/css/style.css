@@ -1,0 +1,248 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f8f3;
+    color: #26382c;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* Header */
+
+.main-header {
+    background: linear-gradient(120deg, #14532d, #26934d);
+    color: white;
+    padding: 30px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.logo-icon {
+    font-size: 35px;
+}
+
+.header-copy h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.header-copy p {
+    color: #d9f5df;
+    font-size: 15px;
+}
+
+.header-icon {
+    margin-left: auto;
+    font-size: 65px;
+    color: #d7f5dc;
+}
+
+/* Cards */
+
+.form-card,
+.table-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.section-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+
+.heading-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e5f5e9;
+    color: #16813d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 19px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    color: #185b31;
+}
+
+/* Form */
+
+.farmer-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #d9e5dc;
+    border-radius: 8px;
+    padding: 0 14px;
+    height: 48px;
+    background-color: #fff;
+}
+
+.input-wrap:focus-within {
+    border-color: #16813d;
+    box-shadow: 0 0 0 2px #e5f5e9;
+}
+
+.input-wrap i {
+    color: #16813d;
+    font-size: 18px;
+    width: 22px;
+    text-align: center;
+}
+
+.input-wrap input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+    background: transparent;
+}
+
+.add-button {
+    grid-column: 1 / -1;
+    background-color: #16813d;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-button:hover {
+    background-color: #11632e;
+}
+
+/* Table */
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 750px;
+}
+
+thead {
+    background-color: #e8f5eb;
+}
+
+th,
+td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5eee7;
+    font-size: 14px;
+}
+
+th {
+    color: #185b31;
+    font-weight: bold;
+}
+
+td {
+    color: #45534a;
+}
+
+tbody tr:hover {
+    background-color: #f7fbf8;
+}
+
+/* Action Buttons */
+
+.edit-button,
+.delete-button {
+    border: none;
+    padding: 9px 11px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+.edit-button {
+    background-color: #e5f0ff;
+    color: #1764b0;
+}
+
+.delete-button {
+    background-color: #ffe8e8;
+    color: #d32f2f;
+}
+
+.edit-button:hover {
+    background-color: #cfe2ff;
+}
+
+.delete-button:hover {
+    background-color: #ffd1d1;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    .main-header {
+        padding: 22px 15px;
+        gap: 12px;
+    }
+
+    .header-copy h1 {
+        font-size: 20px;
+    }
+
+    .header-copy p {
+        font-size: 13px;
+    }
+
+    .header-icon {
+        font-size: 35px;
+    }
+
+    .logo-icon {
+        font-size: 25px;
+    }
+
+    .farmer-form {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card,
+    .table-card {
+        padding: 18px;
+    }
+}

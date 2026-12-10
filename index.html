@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css" integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Farmer Management System</title>
+</head>
+<body>
+    <body>
+
+    <main class="container">
+
+        <!-- Header Section -->
+        <header class="main-header">
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-seedling"></i>
+            </span>
+
+            <div class="header-copy">
+                <h1>Farmer Management System</h1>
+                <p>Manage Farmer Details Easily</p>
+            </div>
+
+            <div class="header-icon" aria-hidden="true">
+                <i class="fa-solid fa-tractor"></i>
+            </div>
+
+        </header>
+
+        <!-- Add Farmer Form -->
+        <section class="form-card">
+
+            <div class="section-heading">
+                <span class="heading-icon">
+                    <i class="fa-solid fa-user-plus"></i>
+                </span>
+                <h2>Add Farmer Info</h2>
+            </div>
+
+            <form class="farmer-form" id="farmerform">
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Farmer Name" id="fname">
+                </label>
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-phone"></i>
+                    <input type="tel" placeholder="Mobile Number" id="mobileno">
+                </label>
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <input type="text" placeholder="Village" id="villname">
+                </label>
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-map"></i>
+                    <input type="text" placeholder="Taluka" id="talname">
+                </label>
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-wheat-awn"></i>
+                    <input type="number" placeholder="Enter Land Area (in Acres)" id="landarea">
+                </label>
+
+                <label class="input-wrap">
+                    <i class="fa-solid fa-seedling"></i>
+                    <input type="text" placeholder="Crop Type" id="croptype">
+                </label>
+
+                <button class="add-button" type="submit"><i class="fa-solid fa-plus"></i>
+                Add Farmer
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- Farmers List -->
+        <section class="table-card">
+
+            <div class="section-heading">
+                <span class="heading-icon">
+                    <i class="fa-solid fa-users"></i>
+                </span>
+                <h2>Farmers List</h2>
+            </div>
+
+            <div class="table-responsive">
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Sr No</th>
+                            <th>Farmer Name</th>
+                            <th>Mobile Number</th>
+                            <th>Village</th>
+                            <th>Taluka</th>
+                            <th>Land Area</th>
+                            <th>Crop Type</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="farmBody">
+                        <!-- <tr>
+                            <td>1</td>
+                            <td>Rahul Patil</td>
+                            <td>9876543210</td>
+                            <td>Nimbhora</td>
+                            <td>Bhadgaon</td>
+                            <td>5 Acres</td>
+                            <td>Wheat</td>
+                            <td>
+                        <button class="edit-button" type="button"><i class="fa-solid fa-pen-to-square"></i>Edit
+                        </button>
+                        <button class="delete-button" type="button"><i class="fa-solid fa-trash"></i> Delete
+                        </button>
+                            </td>
+                        </tr> -->
+                    </tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+    
+    <script src="./assets/js/app.js"></script>
+</body>
+</html>
