@@ -159,6 +159,35 @@ function onUpdateFarmer(){
 });
 }
 
+function onRemove(ele) {
+
+    let REMOVE_ID = ele.closest('tr').id;
+
+    Swal.fire({
+        title: `Do you want to remove the farmer with id ${REMOVE_ID}?`,
+        showDenyButton: true,
+        showCancelButton: true,
+        confirmButtonText: "Confirm",
+        denyButtonText: `Don't Remove`
+    }).then((result) => {
+
+        if (result.isConfirmed) {
+
+            let removeIndex = farmArr.findIndex(f => f.farmID == REMOVE_ID);
+
+            farmArr.splice(removeIndex, 1);
+
+            ele.closest('tr').remove();
+
+            Swal.fire({
+                title: `Farmer with id ${REMOVE_ID} is removed successfully!`,
+                icon: 'success',
+                timer: 3000
+            });
+        }
+    });
+}
+
 
 function farmerTrs(arr){
  let result=''
