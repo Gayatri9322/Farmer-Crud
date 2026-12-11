@@ -248,7 +248,7 @@ tr.innerHTML=`<td>${farmArr.length}</td>
             </td>`
    farmBody.append(tr)
    swal.fire({
-    title:`New Todo Item Created Successfully!!!`,
+    title:`New Farmer Details Created Successfully!!!`,
     timer : 3000 ,
     icon: "success"
 })
