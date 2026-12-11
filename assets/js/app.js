@@ -9,7 +9,9 @@ const talnameControl=document.getElementById('talname');
 const landareaControl=document.getElementById('landarea');
 const croptypeControl=document.getElementById('croptype');
 const farmBody=document.getElementById('farmBody');
-
+const addFarmbutton=document.getElementById('addFarmbutton');
+const updateFarmbutton=document.getElementById('updateFarmbutton');
+const farmTitle=document.getElementById('farmTitle');
 
 let farmArr=[
     {
@@ -104,6 +106,60 @@ let farmArr=[
 }
 ];
 
+function onEdit(ele){
+  let EDIT_Id=ele.closest('tr').id; 
+  let EDIT_OBJ=farmArr.find(f=>f.farmID===EDIT_Id)
+  
+  fnameControl.value=EDIT_OBJ.fname;
+  mobilenControl.value=EDIT_OBJ.mobileno;
+  villnameControl.value=EDIT_OBJ.villname;
+  talnameControl.value=EDIT_OBJ.talname;
+  landareaControl.value=EDIT_OBJ.landarea;
+  croptypeControl.value=EDIT_OBJ.croptype;
+  addFarmbutton.classList.add('d-none');
+  updateFarmbutton.classList.remove('d-none')
+  farmTitle.innerText='Update a Farmer Info'
+  farmerform.setAttribute('edit-id',EDIT_Id);
+}
+
+function onUpdateFarmer(){
+    let Update_ID=farmerform.getAttribute('edit-id')
+    let Update_Obj={
+        fname:fnameControl.value,
+        mobileno:mobilenControl.value,
+        villname:villnameControl.value,
+        talname:talnameControl.value,
+        landarea:landareaControl.value,
+        croptype:croptypeControl.value,
+        farmID:Update_ID
+
+    }
+    let getIndex=farmArr.findIndex(f=>{
+        return f.farmID===Update_ID
+    })
+    farmArr[getIndex]=Update_Obj
+
+    let tr = document.getElementById(Update_ID);
+
+    tr.children[1].innerText = Update_Obj.fname;
+    tr.children[2].innerText = Update_Obj.mobileno;
+    tr.children[3].innerText = Update_Obj.villname;
+    tr.children[4].innerText = Update_Obj.talname;
+    tr.children[5].innerText = Update_Obj.landarea;
+    tr.children[6].innerText = Update_Obj.croptype;
+
+    farmerform.reset();
+    updateFarmbutton.classList.add('d-none');
+    addFarmbutton.classList.remove('d-none');
+    Swal.fire({
+    title: 'Updated Successfully!',
+    text: 'Farmer details updated successfully.',
+    icon: 'success',
+    confirmButtonText: 'OK'
+});
+}
+
+
 function farmerTrs(arr){
  let result=''
  arr.forEach((ele,i) => {
@@ -127,7 +183,6 @@ function farmerTrs(arr){
  farmBody.innerHTML=result;
 }
 farmerTrs(farmArr)
-
 
 
 
@@ -171,4 +226,5 @@ tr.innerHTML=`<td>${farmArr.length}</td>
 }
 
 
-farmerform.addEventListener('submit',onAddfarmer)
+farmerform.addEventListener('submit',onAddfarmer);
+updateFarmbutton.addEventListener('click',onUpdateFarmer);

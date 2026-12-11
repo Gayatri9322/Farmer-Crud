@@ -125,6 +125,7 @@ body {
     background: transparent;
 }
 
+
 .add-button {
     grid-column: 1 / -1;
     background-color: #16813d;
@@ -138,6 +139,21 @@ body {
 }
 
 .add-button:hover {
+    background-color: #11632e;
+}
+.update-button {
+    grid-column: 1 / -1;
+    background-color: #16813d;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.update-button:hover {
     background-color: #11632e;
 }
 

@@ -38,44 +38,49 @@
                 <span class="heading-icon">
                     <i class="fa-solid fa-user-plus"></i>
                 </span>
-                <h2>Add Farmer Info</h2>
+                <h2 id="farmTitle">Add Farmer Info</h2>
             </div>
 
             <form class="farmer-form" id="farmerform">
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-user"></i>
-                    <input type="text" placeholder="Farmer Name" id="fname">
+                    <input type="text" placeholder="Farmer Name" id="fname" required>
                 </label>
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-phone"></i>
-                    <input type="tel" placeholder="Mobile Number" id="mobileno">
+                    <input type="tel" placeholder="Mobile Number" id="mobileno" required>
                 </label>
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-location-dot"></i>
-                    <input type="text" placeholder="Village" id="villname">
+                    <input type="text" placeholder="Village" id="villname" required>
                 </label>
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-map"></i>
-                    <input type="text" placeholder="Taluka" id="talname">
+                    <input type="text" placeholder="Taluka" id="talname" required>
                 </label>
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-wheat-awn"></i>
-                    <input type="number" placeholder="Enter Land Area (in Acres)" id="landarea">
+                    <input type="number" placeholder="Enter Land Area (in Acres)" id="landarea" required>
                 </label>
 
                 <label class="input-wrap">
                     <i class="fa-solid fa-seedling"></i>
-                    <input type="text" placeholder="Crop Type" id="croptype">
+                    <input type="text" placeholder="Crop Type" id="croptype" required>
                 </label>
 
-                <button class="add-button" type="submit"><i class="fa-solid fa-plus"></i>
-                Add Farmer
-                </button>
+                <button class="add-button" id="addFarmbutton" type="submit"><i class="fa-solid fa-plus"></i>
+                 Add a Farmer
+                 </button>
+
+                 <button class="update-button d-none" id="updateFarmbutton" type="button"><i class="fa-solid fa-plus"></i>
+                 Update a Farmer
+                 </button>
+
 
             </form>
 
